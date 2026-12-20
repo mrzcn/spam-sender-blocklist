@@ -14,6 +14,7 @@ Kurumsal e-posta altyapımıza gelen spam ve kimlik avı (phishing) iletilerinde
 |---|---|
 | [`domains.txt`](domains.txt) | Spam gönderen domainler (satır başına bir domain) |
 | [`emails.txt`](emails.txt) | Spam gönderen e-posta adresleri (satır başına bir adres) |
+| [`disposable-domains.txt`](disposable-domains.txt) | Geçici / tek kullanımlık e-posta sağlayıcı domainleri (kayıt ve form doğrulamasında reddetmek için). Liste 2020'de derlendi; bazı domainler artık çalışmıyor olabilir. Hâlâ MX kaydı olanları görmek için: `ruby tools/mxlookup.rb` |
 | [`review-legit-domains.txt`](review-legit-domains.txt) | Spam iletilerde gönderici olarak görülen ama **meşru** olan domainler (ör. sosyal ağlar, büyük e-posta sağlayıcıları, resmî kurumlar). Büyük olasılıkla taklit edilmiş ya da kötüye kullanılmış adreslerdir. **Doğrudan engellemeyin.** Yalnızca bilgi için tutulur. |
 
 Dosyalarda yorum ya da başlık satırı yok. Hepsi küçük harfe çevrilmiş, tekrar eden kayıtlar ayıklanmış ve alfabetik sıralanmış durumda. Bu yüzden doğrudan içe aktarılabilir.
@@ -66,6 +67,7 @@ Sender lists compiled from spam and phishing messages received by our corporate 
 |---|---|
 | [`domains.txt`](domains.txt) | Domains that sent spam (one domain per line) |
 | [`emails.txt`](emails.txt) | E-mail addresses that sent spam (one address per line) |
+| [`disposable-domains.txt`](disposable-domains.txt) | Disposable / throwaway e-mail provider domains (for rejecting sign-ups and form submissions). Compiled in 2020; some domains may no longer be active. To list those that still have an MX record: `ruby tools/mxlookup.rb` |
 | [`review-legit-domains.txt`](review-legit-domains.txt) | Domains seen as the sender of spam but which are **legitimate** (e.g. social networks, major mailbox providers, government bodies), most likely spoofed or abused. **Do not block them directly.** They are kept for reference only. |
 
 The files have no comment or header lines. All entries are lowercased, de-duplicated and sorted alphabetically, so they can be imported as they are.
